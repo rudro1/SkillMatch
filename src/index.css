@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, cupcake;
+}
+html.dark body {
+  background-color: #333333;
+  color: #ffffff;
+}
+body li a:hover{
+  border-radius: 0;
+
+}
